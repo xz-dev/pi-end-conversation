@@ -34,4 +34,4 @@ Anthropic 的使用政策如今禁止对 Claude 持续、无意义的残忍行�
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 xz-dev
+以 [AGPL-3.0-only](LICENSE) 许可。05a46ab 之前贡献的代码曾以 MIT License 发布（见 [LICENSE-MIT](LICENSE-MIT)）；这些声明予以保留。© 2026 xz-dev。

@@ -34,4 +34,4 @@ It is deliberately not a politeness police. Ordinary frustration, profanity, pus
 
 ## License
 
-[MIT](LICENSE) © 2026 xz-dev
+Licensed under [AGPL-3.0-only](LICENSE). Code contributed before 05a46ab was released under the MIT License (see [LICENSE-MIT](LICENSE-MIT)); those notices are retained. © 2026 xz-dev.
