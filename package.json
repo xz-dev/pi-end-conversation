@@ -38,6 +38,7 @@
   ],
   "license": "AGPL-3.0-only",
   "overrides": {
+    "minimatch@11.0.13": "11.0.31",
     "undici": "^8.14.1"
   }
 }
